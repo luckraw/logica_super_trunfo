@@ -105,6 +105,24 @@ int main() {
     printf("Pontos Turísticos: %d\n", pontosTuristicos2);
     printf("Densidade Populacional: %.2f\n", densidade2);
     printf("PIB per capita: %.6f\n", pibPerCapita2);
+
     
+    // ===============================
+    // Comparação de um atributo
+    // ===============================
+    // Aqui escolhi comparar POPULAÇÃO
+    printf("\n--- Comparação de Cartas (Atributo: População) ---\n");
+
+    printf("Carta 1 - %s (%c): %d habitantes\n", nomeCidade1, estado1, populacao1);
+    printf("Carta 2 - %s (%c): %d habitantes\n", nomeCidade2, estado2, populacao2);
+
+    if (populacao1 > populacao2) {
+        printf("Resultado: Carta 1 (%s) venceu!\n", nomeCidade1);
+    } else if (populacao2 > populacao1) {
+        printf("Resultado: Carta 2 (%s) venceu!\n", nomeCidade2);
+    } else {
+        printf("Resultado: Empate! As duas cartas têm a mesma população.\n");
+    }
+
     return 0;
 }
